@@ -18,8 +18,7 @@ reponame="pastevault"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=ghcr.io/arc53/pastevault-backend
-app_version=v0.1.5
-
+app_version=v0.3.2
 # Create a new empty container image
 container=$(buildah from scratch)
 
